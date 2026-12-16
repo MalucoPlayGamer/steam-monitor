@@ -1,14 +1,14 @@
 {
   "Stable": {
-    "version": "1794536281",
-    "updated_utc": "2026-11-13 02:18:01 UTC",
-    "steamclient64": "669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b",
-    "steamui": "2dfb0a5d50dd90667549cc7d413c7bfb0794c9af4ebaf08bf1cf7d938a11ea93"
+    "version": "1797451042",
+    "updated_utc": "2026-12-16 19:57:22 UTC",
+    "steamclient64": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
+    "steamui": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21"
   },
   "Beta": {
-    "version": "1797376590",
-    "updated_utc": "2026-12-15 23:16:30 UTC",
-    "steamclient64": "7e1a74f837498357d730f81320311a9767e5c064b6dd305694ed3cd6665f6cee",
-    "steamui": "d448b6ad188e191d60b8e170111adea8435e3ff0bf451efbcf07485efd05551f"
+    "version": "1797451042",
+    "updated_utc": "2026-12-16 19:57:22 UTC",
+    "steamclient64": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
+    "steamui": "b14ff6e7b5b28e64c18cbbd71a8e23cdbf0c6cf9fd4b35f5e1cdd792e3c9af21"
   }
 }
