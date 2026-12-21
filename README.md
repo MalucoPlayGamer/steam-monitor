@@ -7,4 +7,4 @@ Automatically published by MalucoPlayGamer steam-monitor.
 | Channel | Version | Updated (UTC) |
 | --- | --- | --- |
 | Stable | 1797451042 | 2026-12-16 19:57:22 UTC |
-| Beta | 1797787341 | 2026-12-20 17:22:21 UTC |
+| Beta | 1797808375 | 2026-12-20 23:12:55 UTC |
